@@ -21408,22 +21408,6 @@ SUMMARY:[Indeco] Indicadores econômicos Selecionados (Indeco)
 DESCRIPTION:Indicadores econômicos Selecionados (Indeco)
 END:VEVENT
 BEGIN:VEVENT
-UID:pmi-industrial-2026-09@calendario-economico
-DTSTAMP:20261001T130000Z
-DTSTART;TZID=America/Sao_Paulo:20261001T100000
-DTEND;TZID=America/Sao_Paulo:20261001T103000
-SUMMARY:[PMI] PMI Industrial Brasil – setembro/2026
-DESCRIPTION:PMI Industrial Brasil\, referência setembro/2026. Data estimad
- a pela regra publicada pela S&P Global: PMI industrial no 1º dia útil do
-  mês e PMI de serviços no 3º dia útil\, por volta das 10:00 em Brasíl
- ia (13:00 UTC). O calendário oficial não listou este mês. A conta de di
- a útil pula fim de semana e feriado nacional (inclui carnaval\, sexta-fei
- ra santa e Corpus Christi)\; a S&P pode não observar algum desses feriado
- s.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDat
- es
-URL:https://www.pmi.spglobal.com/Public/Release/ReleaseDates
-END:VEVENT
-BEGIN:VEVENT
 UID:ibge-4306@calendario-economico
 DTSTAMP:20261002T120000Z
 DTSTART;TZID=America/Sao_Paulo:20261002T090000
@@ -21454,22 +21438,6 @@ DTSTAMP:20260130T202300Z
 DTSTART;TZID=America/Sao_Paulo:20261005T083000
 SUMMARY:[Focus] Relatório Focus
 DESCRIPTION:Relatório Focus
-END:VEVENT
-BEGIN:VEVENT
-UID:pmi-servicos-2026-09@calendario-economico
-DTSTAMP:20261005T130000Z
-DTSTART;TZID=America/Sao_Paulo:20261005T100000
-DTEND;TZID=America/Sao_Paulo:20261005T103000
-SUMMARY:[PMI] PMI de Serviços Brasil – setembro/2026
-DESCRIPTION:PMI de Serviços Brasil\, referência setembro/2026. Data estim
- ada pela regra publicada pela S&P Global: PMI industrial no 1º dia útil 
- do mês e PMI de serviços no 3º dia útil\, por volta das 10:00 em Bras
- ília (13:00 UTC). O calendário oficial não listou este mês. A conta de
-  dia útil pula fim de semana e feriado nacional (inclui carnaval\, sexta-
- feira santa e Corpus Christi)\; a S&P pode não observar algum desses feri
- ados.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/Release
- Dates
-URL:https://www.pmi.spglobal.com/Public/Release/ReleaseDates
 END:VEVENT
 BEGIN:VEVENT
 UID:agendaics30ReuniãodoGRC
@@ -25526,6 +25494,38 @@ DESCRIPTION:PMI de Serviços Brasil\, referência dezembro/2027. Data estim
  feira santa e Corpus Christi)\; a S&P pode não observar algum desses feri
  ados.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/Release
  Dates
+URL:https://www.pmi.spglobal.com/Public/Release/ReleaseDates
+END:VEVENT
+BEGIN:VEVENT
+UID:pmi-industrial-2028-01@calendario-economico
+DTSTAMP:20280201T130000Z
+DTSTART;TZID=America/Sao_Paulo:20280201T100000
+DTEND;TZID=America/Sao_Paulo:20280201T103000
+SUMMARY:[PMI] PMI Industrial Brasil – janeiro/2028
+DESCRIPTION:PMI Industrial Brasil\, referência janeiro/2028. Data estimada
+  pela regra publicada pela S&P Global: PMI industrial no 1º dia útil do 
+ mês e PMI de serviços no 3º dia útil\, por volta das 10:00 em Brasíli
+ a (13:00 UTC). O calendário oficial não listou este mês. A conta de dia
+  útil pula fim de semana e feriado nacional (inclui carnaval\, sexta-feir
+ a santa e Corpus Christi)\; a S&P pode não observar algum desses feriados
+ .\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDate
+ s
+URL:https://www.pmi.spglobal.com/Public/Release/ReleaseDates
+END:VEVENT
+BEGIN:VEVENT
+UID:pmi-servicos-2028-01@calendario-economico
+DTSTAMP:20280203T130000Z
+DTSTART;TZID=America/Sao_Paulo:20280203T100000
+DTEND;TZID=America/Sao_Paulo:20280203T103000
+SUMMARY:[PMI] PMI de Serviços Brasil – janeiro/2028
+DESCRIPTION:PMI de Serviços Brasil\, referência janeiro/2028. Data estima
+ da pela regra publicada pela S&P Global: PMI industrial no 1º dia útil d
+ o mês e PMI de serviços no 3º dia útil\, por volta das 10:00 em Brasí
+ lia (13:00 UTC). O calendário oficial não listou este mês. A conta de d
+ ia útil pula fim de semana e feriado nacional (inclui carnaval\, sexta-fe
+ ira santa e Corpus Christi)\; a S&P pode não observar algum desses feriad
+ os.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDa
+ tes
 URL:https://www.pmi.spglobal.com/Public/Release/ReleaseDates
 END:VEVENT
 END:VCALENDAR

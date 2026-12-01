@@ -20,26 +20,6 @@
     "all_day": false
   },
   {
-    "uid": "pmi-industrial-2026-09@calendario-economico",
-    "tag": "PMI",
-    "summary": "PMI Industrial Brasil – setembro/2026",
-    "description": "PMI Industrial Brasil, referência setembro/2026. Data estimada pela regra publicada pela S&P Global: PMI industrial no 1º dia útil do mês e PMI de serviços no 3º dia útil, por volta das 10:00 em Brasília (13:00 UTC). O calendário oficial não listou este mês. A conta de dia útil pula fim de semana e feriado nacional (inclui carnaval, sexta-feira santa e Corpus Christi); a S&P pode não observar algum desses feriados.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
-    "start": "2026-10-01T10:00:00-03:00",
-    "end": "2026-10-01T10:30:00-03:00",
-    "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
-    "all_day": false
-  },
-  {
-    "uid": "pmi-servicos-2026-09@calendario-economico",
-    "tag": "PMI",
-    "summary": "PMI de Serviços Brasil – setembro/2026",
-    "description": "PMI de Serviços Brasil, referência setembro/2026. Data estimada pela regra publicada pela S&P Global: PMI industrial no 1º dia útil do mês e PMI de serviços no 3º dia útil, por volta das 10:00 em Brasília (13:00 UTC). O calendário oficial não listou este mês. A conta de dia útil pula fim de semana e feriado nacional (inclui carnaval, sexta-feira santa e Corpus Christi); a S&P pode não observar algum desses feriados.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
-    "start": "2026-10-05T10:00:00-03:00",
-    "end": "2026-10-05T10:30:00-03:00",
-    "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
-    "all_day": false
-  },
-  {
     "uid": "pmi-industrial-2026-10@calendario-economico",
     "tag": "PMI",
     "summary": "PMI Industrial Brasil – outubro/2026",
@@ -316,6 +296,26 @@
     "description": "PMI de Serviços Brasil, referência dezembro/2027. Data estimada pela regra publicada pela S&P Global: PMI industrial no 1º dia útil do mês e PMI de serviços no 3º dia útil, por volta das 10:00 em Brasília (13:00 UTC). O calendário oficial não listou este mês. A conta de dia útil pula fim de semana e feriado nacional (inclui carnaval, sexta-feira santa e Corpus Christi); a S&P pode não observar algum desses feriados.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
     "start": "2028-01-05T10:00:00-03:00",
     "end": "2028-01-05T10:30:00-03:00",
+    "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
+    "all_day": false
+  },
+  {
+    "uid": "pmi-industrial-2028-01@calendario-economico",
+    "tag": "PMI",
+    "summary": "PMI Industrial Brasil – janeiro/2028",
+    "description": "PMI Industrial Brasil, referência janeiro/2028. Data estimada pela regra publicada pela S&P Global: PMI industrial no 1º dia útil do mês e PMI de serviços no 3º dia útil, por volta das 10:00 em Brasília (13:00 UTC). O calendário oficial não listou este mês. A conta de dia útil pula fim de semana e feriado nacional (inclui carnaval, sexta-feira santa e Corpus Christi); a S&P pode não observar algum desses feriados.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
+    "start": "2028-02-01T10:00:00-03:00",
+    "end": "2028-02-01T10:30:00-03:00",
+    "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
+    "all_day": false
+  },
+  {
+    "uid": "pmi-servicos-2028-01@calendario-economico",
+    "tag": "PMI",
+    "summary": "PMI de Serviços Brasil – janeiro/2028",
+    "description": "PMI de Serviços Brasil, referência janeiro/2028. Data estimada pela regra publicada pela S&P Global: PMI industrial no 1º dia útil do mês e PMI de serviços no 3º dia útil, por volta das 10:00 em Brasília (13:00 UTC). O calendário oficial não listou este mês. A conta de dia útil pula fim de semana e feriado nacional (inclui carnaval, sexta-feira santa e Corpus Christi); a S&P pode não observar algum desses feriados.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
+    "start": "2028-02-03T10:00:00-03:00",
+    "end": "2028-02-03T10:30:00-03:00",
     "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
     "all_day": false
   }
