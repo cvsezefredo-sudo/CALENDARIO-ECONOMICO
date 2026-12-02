@@ -22464,9 +22464,14 @@ DTSTAMP:20261201T130000Z
 DTSTART;TZID=America/Sao_Paulo:20261201T100000
 DTEND;TZID=America/Sao_Paulo:20261201T103000
 SUMMARY:[PMI] PMI Industrial Brasil – novembro/2026
-DESCRIPTION:PMI Industrial Brasil\, referência novembro/2026. Horário ofi
- cial convertido de UTC para Brasília (10:00).\nFonte: https://www.pmi.spg
- lobal.com/Public/Release/ReleaseDates
+DESCRIPTION:PMI Industrial Brasil\, referência novembro/2026. Data estimad
+ a pela regra publicada pela S&P Global: PMI industrial no 1º dia útil do
+  mês e PMI de serviços no 3º dia útil\, por volta das 10:00 em Brasíl
+ ia (13:00 UTC). O calendário oficial não listou este mês. A conta de di
+ a útil pula fim de semana e feriado nacional (inclui carnaval\, sexta-fei
+ ra santa e Corpus Christi)\; a S&P pode não observar algum desses feriado
+ s.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDat
+ es
 URL:https://www.pmi.spglobal.com/Public/Release/ReleaseDates
 END:VEVENT
 BEGIN:VEVENT
