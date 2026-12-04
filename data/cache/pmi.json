@@ -1,5 +1,15 @@
 [
   {
+    "uid": "pmi-industrial-2026-12@calendario-economico",
+    "tag": "PMI",
+    "summary": "PMI Industrial Brasil – dezembro/2026",
+    "description": "PMI Industrial Brasil, referência dezembro/2026. Horário oficial convertido de UTC para Brasília (10:00).\nFonte: https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
+    "start": "2027-01-04T10:00:00-03:00",
+    "end": "2027-01-04T10:30:00-03:00",
+    "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
+    "all_day": false
+  },
+  {
     "uid": "pmi-industrial-2026-10@calendario-economico",
     "tag": "PMI",
     "summary": "PMI Industrial Brasil – outubro/2026",
@@ -36,16 +46,6 @@
     "description": "PMI de Serviços Brasil, referência novembro/2026. Data estimada pela regra publicada pela S&P Global: PMI industrial no 1º dia útil do mês e PMI de serviços no 3º dia útil, por volta das 10:00 em Brasília (13:00 UTC). O calendário oficial não listou este mês. A conta de dia útil pula fim de semana e feriado nacional (inclui carnaval, sexta-feira santa e Corpus Christi); a S&P pode não observar algum desses feriados.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
     "start": "2026-12-03T10:00:00-03:00",
     "end": "2026-12-03T10:30:00-03:00",
-    "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
-    "all_day": false
-  },
-  {
-    "uid": "pmi-industrial-2026-12@calendario-economico",
-    "tag": "PMI",
-    "summary": "PMI Industrial Brasil – dezembro/2026",
-    "description": "PMI Industrial Brasil, referência dezembro/2026. Data estimada pela regra publicada pela S&P Global: PMI industrial no 1º dia útil do mês e PMI de serviços no 3º dia útil, por volta das 10:00 em Brasília (13:00 UTC). O calendário oficial não listou este mês. A conta de dia útil pula fim de semana e feriado nacional (inclui carnaval, sexta-feira santa e Corpus Christi); a S&P pode não observar algum desses feriados.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
-    "start": "2027-01-04T10:00:00-03:00",
-    "end": "2027-01-04T10:30:00-03:00",
     "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates",
     "all_day": false
   },
