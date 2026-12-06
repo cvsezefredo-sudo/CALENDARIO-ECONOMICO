@@ -23117,14 +23117,9 @@ DTSTAMP:20270106T130000Z
 DTSTART;TZID=America/Sao_Paulo:20270106T100000
 DTEND;TZID=America/Sao_Paulo:20270106T103000
 SUMMARY:[PMI] PMI de Serviços Brasil – dezembro/2026
-DESCRIPTION:PMI de Serviços Brasil\, referência dezembro/2026. Data estim
- ada pela regra publicada pela S&P Global: PMI industrial no 1º dia útil 
- do mês e PMI de serviços no 3º dia útil\, por volta das 10:00 em Bras
- ília (13:00 UTC). O calendário oficial não listou este mês. A conta de
-  dia útil pula fim de semana e feriado nacional (inclui carnaval\, sexta-
- feira santa e Corpus Christi)\; a S&P pode não observar algum desses feri
- ados.\nFonte da regra: https://www.pmi.spglobal.com/Public/Release/Release
- Dates
+DESCRIPTION:PMI de Serviços Brasil\, referência dezembro/2026. Horário o
+ ficial convertido de UTC para Brasília (10:00).\nFonte: https://www.pmi.s
+ pglobal.com/Public/Release/ReleaseDates
 URL:https://www.pmi.spglobal.com/Public/Release/ReleaseDates
 END:VEVENT
 BEGIN:VEVENT
