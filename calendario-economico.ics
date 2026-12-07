@@ -22656,6 +22656,20 @@ DESCRIPTION:Estudos e Pesquisas Estruturais e Especiais do IBGE: Estatísti
 URL:https://servicodados.ibge.gov.br/api/v3/calendario/9110
 END:VEVENT
 BEGIN:VEVENT
+UID:ibge-4595@calendario-economico
+DTSTAMP:20261209T130000Z
+DTSTART;TZID=America/Sao_Paulo:20261209T100000
+DTEND;TZID=America/Sao_Paulo:20261209T103000
+SUMMARY:[IBGE] Base Cartográfica Contínua do Estado do Rio Grande do Nort
+ e\, escala 1:100.000\, B
+DESCRIPTION:Produtos da Geociências do IBGE: Base Cartográfica Contínua 
+ do Estado do Rio Grande do Norte\, escala 1:100.000\, BC100_RN\, versão 2
+ 026.\nHorário de Brasília\, convertido do UTC publicado na API de calend
+ ário do IBGE (12:00 UTC corresponde a 09:00 em Brasília).\nFonte: https:
+ //servicodados.ibge.gov.br/api/v3/calendario/15807
+URL:https://servicodados.ibge.gov.br/api/v3/calendario/15807
+END:VEVENT
+BEGIN:VEVENT
 UID:agendaics200IndicadoreseconômicosSelecionados(Indeco)
 DTSTAMP:20250903T184200Z
 DTSTART;TZID=America/Sao_Paulo:20261209T143000
@@ -22789,6 +22803,13 @@ DTSTAMP:20260130T203000Z
 DTSTART;TZID=America/Sao_Paulo:20261214T083000
 SUMMARY:[Focus] Relatório Focus
 DESCRIPTION:Relatório Focus
+END:VEVENT
+BEGIN:VEVENT
+UID:agendaics23Firmus-PesquisadeExpectativasdeEmpresas
+DTSTAMP:20261207T185000Z
+DTSTART;TZID=America/Sao_Paulo:20261214T100000
+SUMMARY:[Sondagens] Firmus - Pesquisa de Expectativas de Empresas
+DESCRIPTION:Firmus - Pesquisa de Expectativas de Empresas
 END:VEVENT
 BEGIN:VEVENT
 UID:agendaics65AtadaReuniãodoCopom
@@ -22968,13 +22989,6 @@ DTSTAMP:20260130T203000Z
 DTSTART;TZID=America/Sao_Paulo:20261221T083000
 SUMMARY:[Focus] Relatório Focus
 DESCRIPTION:Relatório Focus
-END:VEVENT
-BEGIN:VEVENT
-UID:agendaics23Firmus-PesquisadeExpectativasdeEmpresas
-DTSTAMP:20251002T125100Z
-DTSTART;TZID=America/Sao_Paulo:20261221T100000
-SUMMARY:[Sondagens] Firmus - Pesquisa de Expectativas de Empresas
-DESCRIPTION:Firmus - Pesquisa de Expectativas de Empresas
 END:VEVENT
 BEGIN:VEVENT
 UID:ibge-4343@calendario-economico
@@ -23258,6 +23272,13 @@ DESCRIPTION:Divulgação de Indicadores do IBGE: Prognóstico da Safra (3º
 URL:https://servicodados.ibge.gov.br/api/v3/calendario/19068
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics44EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181700Z
+DTSTART;TZID=America/Sao_Paulo:20270114T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
+END:VEVENT
+BEGIN:VEVENT
 UID:ibge-4354@calendario-economico
 DTSTAMP:20270115T120000Z
 DTSTART;TZID=America/Sao_Paulo:20270115T090000
@@ -23482,6 +23503,13 @@ SUMMARY:[IC-Br] Índice de Commodities – Brasil (IC-Br)
 DESCRIPTION:Índice de Commodities – Brasil (IC-Br)
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics30RankingdeReclamações–4ºtrimestrede2026
+DTSTAMP:20261207T174000Z
+DTSTART;TZID=America/Sao_Paulo:20270204T150000
+SUMMARY:[Ranking] Ranking de Reclamações – 4º trimestre de 2026
+DESCRIPTION:Ranking de Reclamações – 4º trimestre de 2026
+END:VEVENT
+BEGIN:VEVENT
 UID:eventosics161ConferênciaAnualdoBancoCentraldoBrasil-chamadaparaaSubmis
  sãodeArtigos
 DTSTAMP:20261123T161300Z
@@ -23545,6 +23573,13 @@ DESCRIPTION:Divulgação de Indicadores do IBGE: Pesquisa Mensal de Serviç
 URL:https://servicodados.ibge.gov.br/api/v3/calendario/9229
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics34RankingdeConsórcios–2ºsemestrede2026
+DTSTAMP:20261207T175100Z
+DTSTART;TZID=America/Sao_Paulo:20270216T150000
+SUMMARY:[Ranking] Ranking de Consórcios – 2º semestre de 2026
+DESCRIPTION:Ranking de Consórcios – 2º semestre de 2026
+END:VEVENT
+BEGIN:VEVENT
 UID:ibge-4361@calendario-economico
 DTSTAMP:20270217T120000Z
 DTSTART;TZID=America/Sao_Paulo:20270217T090000
@@ -23570,6 +23605,13 @@ DTSTAMP:20260114T140200Z
 DTSTART;TZID=America/Sao_Paulo:20270218T090000
 SUMMARY:[IBC-Br] Índice de Atividade Econômica do Banco Central (IBC-Br)
 DESCRIPTION:Índice de Atividade Econômica do Banco Central (IBC-Br)
+END:VEVENT
+BEGIN:VEVENT
+UID:agendaics45EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181700Z
+DTSTART;TZID=America/Sao_Paulo:20270218T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
 END:VEVENT
 BEGIN:VEVENT
 UID:ibge-4362@calendario-economico
@@ -23775,6 +23817,13 @@ SUMMARY:[PTC] Pesquisa de Estabilidade Financeira – PEF
 DESCRIPTION:Pesquisa de Estabilidade Financeira – PEF
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics46EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181600Z
+DTSTART;TZID=America/Sao_Paulo:20270316T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
+END:VEVENT
+BEGIN:VEVENT
 UID:agendaics214IndicadoreseconômicosSelecionados(Indeco)
 DTSTAMP:20261001T221700Z
 DTSTART;TZID=America/Sao_Paulo:20270317T143000
@@ -23971,6 +24020,13 @@ DESCRIPTION:CPI dos EUA\, mês de referência março/2027.\nHorário origin
 URL:https://www.bls.gov/schedule/news_release/cpi.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics47EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181600Z
+DTSTART;TZID=America/Sao_Paulo:20270413T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
+END:VEVENT
+BEGIN:VEVENT
 UID:agendaics218IndicadoreseconômicosSelecionados(Indeco)
 DTSTAMP:20261001T221700Z
 DTSTART;TZID=America/Sao_Paulo:20270414T143000
@@ -24108,6 +24164,13 @@ SUMMARY:[Indeco] Indicadores econômicos Selecionados (Indeco)
 DESCRIPTION:Indicadores econômicos Selecionados (Indeco)
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics31RankingdeReclamações–1ºtrimestrede2027
+DTSTAMP:20261207T174800Z
+DTSTART;TZID=America/Sao_Paulo:20270506T150000
+SUMMARY:[Ranking] Ranking de Reclamações – 1º trimestre de 2027
+DESCRIPTION:Ranking de Reclamações – 1º trimestre de 2027
+END:VEVENT
+BEGIN:VEVENT
 UID:bls-empsit-2027-05-07@calendario-economico
 DTSTAMP:20270507T123000Z
 DTSTART;TZID=America/Sao_Paulo:20270507T093000
@@ -24135,6 +24198,13 @@ DTSTAMP:20261001T222300Z
 DTSTART;TZID=America/Sao_Paulo:20270512T143000
 SUMMARY:[Indeco] Indicadores econômicos Selecionados (Indeco)
 DESCRIPTION:Indicadores econômicos Selecionados (Indeco)
+END:VEVENT
+BEGIN:VEVENT
+UID:agendaics48EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181600Z
+DTSTART;TZID=America/Sao_Paulo:20270513T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
 END:VEVENT
 BEGIN:VEVENT
 UID:agendaics223IndicadoreseconômicosSelecionados(Indeco)
@@ -24302,6 +24372,13 @@ DTSTAMP:20261002T193900Z
 DTSTART;TZID=America/Sao_Paulo:20270610T143000
 SUMMARY:[PTC] Pesquisa de Estabilidade Financeira – PEF
 DESCRIPTION:Pesquisa de Estabilidade Financeira – PEF
+END:VEVENT
+BEGIN:VEVENT
+UID:agendaics49EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181600Z
+DTSTART;TZID=America/Sao_Paulo:20270615T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
 END:VEVENT
 BEGIN:VEVENT
 UID:agendaics227IndicadoreseconômicosSelecionados(Indeco)
@@ -24478,6 +24555,13 @@ SUMMARY:[Indeco] Indicadores econômicos Selecionados (Indeco)
 DESCRIPTION:Indicadores econômicos Selecionados (Indeco)
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics50EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181500Z
+DTSTART;TZID=America/Sao_Paulo:20270715T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
+END:VEVENT
+BEGIN:VEVENT
 UID:agendaics232IndicadoreseconômicosSelecionados(Indeco)
 DTSTAMP:20261001T222700Z
 DTSTART;TZID=America/Sao_Paulo:20270721T143000
@@ -24651,6 +24735,13 @@ SUMMARY:[Indeco] Indicadores econômicos Selecionados (Indeco)
 DESCRIPTION:Indicadores econômicos Selecionados (Indeco)
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics32RankingdeReclamações–2ºtrimestrede2027
+DTSTAMP:20261207T174800Z
+DTSTART;TZID=America/Sao_Paulo:20270812T150000
+SUMMARY:[Ranking] Ranking de Reclamações – 2º trimestre de 2027
+DESCRIPTION:Ranking de Reclamações – 2º trimestre de 2027
+END:VEVENT
+BEGIN:VEVENT
 UID:agendaics15ReuniãodoCoremec
 DTSTAMP:20261008T204100Z
 DTSTART;TZID=America/Sao_Paulo:20270813T000000
@@ -24658,11 +24749,25 @@ SUMMARY:[Coremec] Reunião do Coremec
 DESCRIPTION:Reunião do Coremec
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics51EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181500Z
+DTSTART;TZID=America/Sao_Paulo:20270817T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
+END:VEVENT
+BEGIN:VEVENT
 UID:agendaics236IndicadoreseconômicosSelecionados(Indeco)
 DTSTAMP:20261001T222700Z
 DTSTART;TZID=America/Sao_Paulo:20270818T143000
 SUMMARY:[Indeco] Indicadores econômicos Selecionados (Indeco)
 DESCRIPTION:Indicadores econômicos Selecionados (Indeco)
+END:VEVENT
+BEGIN:VEVENT
+UID:agendaics35RankingdeConsórcios–1ºsemestrede2027
+DTSTAMP:20261207T175100Z
+DTSTART;TZID=America/Sao_Paulo:20270819T150000
+SUMMARY:[Ranking] Ranking de Consórcios – 1º semestre de 2027
+DESCRIPTION:Ranking de Consórcios – 1º semestre de 2027
 END:VEVENT
 BEGIN:VEVENT
 UID:agendaics229ReuniãodaComoc
@@ -24824,6 +24929,13 @@ DTSTAMP:20261001T223200Z
 DTSTART;TZID=America/Sao_Paulo:20270915T143000
 SUMMARY:[Indeco] Indicadores econômicos Selecionados (Indeco)
 DESCRIPTION:Indicadores econômicos Selecionados (Indeco)
+END:VEVENT
+BEGIN:VEVENT
+UID:agendaics52EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181500Z
+DTSTART;TZID=America/Sao_Paulo:20270916T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
 END:VEVENT
 BEGIN:VEVENT
 UID:agendaics241IndicadoreseconômicosSelecionados(Indeco)
@@ -25015,6 +25127,13 @@ DESCRIPTION:CPI dos EUA\, mês de referência setembro/2027.\nHorário orig
 URL:https://www.bls.gov/schedule/news_release/cpi.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics53EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181400Z
+DTSTART;TZID=America/Sao_Paulo:20271019T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
+END:VEVENT
+BEGIN:VEVENT
 UID:agendaics231ReuniãodaComoc
 DTSTAMP:20261008T193200Z
 DTSTART;TZID=America/Sao_Paulo:20271020T000000
@@ -25157,6 +25276,13 @@ DESCRIPTION:Payroll dos EUA\, mês de referência outubro/2027.\nHorário o
 URL:https://www.bls.gov/schedule/news_release/empsit.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:agendaics33RankingdeReclamações–3ºtrimestrede2027
+DTSTAMP:20261207T174800Z
+DTSTART;TZID=America/Sao_Paulo:20271109T150000
+SUMMARY:[Ranking] Ranking de Reclamações – 3º trimestre de 2027
+DESCRIPTION:Ranking de Reclamações – 3º trimestre de 2027
+END:VEVENT
+BEGIN:VEVENT
 UID:bls-cpi-2027-11-10@calendario-economico
 DTSTAMP:20271110T133000Z
 DTSTART;TZID=America/Sao_Paulo:20271110T103000
@@ -25194,6 +25320,13 @@ DTSTAMP:20261008T202700Z
 DTSTART;TZID=America/Sao_Paulo:20271118T000000
 SUMMARY:[CMN] Reunião do CMN
 DESCRIPTION:Reunião do CMN
+END:VEVENT
+BEGIN:VEVENT
+UID:agendaics54EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181400Z
+DTSTART;TZID=America/Sao_Paulo:20271118T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
 END:VEVENT
 BEGIN:VEVENT
 UID:agendaics34PesquisaTrimestraldeCondiçõesdeCrédito–PTC
@@ -25396,6 +25529,13 @@ DTSTART;TZID=America/Sao_Paulo:20271216T080000
 DTEND;TZID=America/Sao_Paulo:20271216T080000
 SUMMARY:[Pol. Monetária] Relatório de Política Monetária
 DESCRIPTION:Relatório de Política Monetária
+END:VEVENT
+BEGIN:VEVENT
+UID:agendaics55EstatísticasdoValoresaReceber
+DTSTAMP:20261207T181400Z
+DTSTART;TZID=America/Sao_Paulo:20271216T110000
+SUMMARY:[Receber] Estatísticas do Valores a Receber
+DESCRIPTION:Estatísticas do Valores a Receber
 END:VEVENT
 BEGIN:VEVENT
 UID:agendaics233ReuniãodaComoc

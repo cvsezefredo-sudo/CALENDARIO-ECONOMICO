@@ -28100,6 +28100,366 @@
       {
         "name": "UID",
         "params": "",
+        "value": "agendaics55EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181400Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20271216T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics54EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181400Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20271118T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics53EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181400Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20271019T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics52EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181500Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270916T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics51EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181500Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270817T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics50EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181500Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270715T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics49EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181600Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270615T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics48EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181600Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270513T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics47EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181600Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270413T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics46EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181600Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270316T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics45EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181700Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270218T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics44EstatísticasdoValoresaReceber"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T181700Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270114T110000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Receber] Estatísticas do Valores a Receber"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Estatísticas do Valores a Receber"
+      }
+    ]
+  },
+  {
+    "tag": "Receber",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
         "value": "agendaics43EstatísticasdoValoresaReceber"
       },
       {
@@ -65590,6 +65950,186 @@
       {
         "name": "UID",
         "params": "",
+        "value": "agendaics33RankingdeReclamações–3ºtrimestrede2027"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T174800Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20271109T150000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Ranking] Ranking de Reclamações – 3º trimestre de 2027"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Ranking de Reclamações – 3º trimestre de 2027"
+      }
+    ]
+  },
+  {
+    "tag": "Ranking",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics35RankingdeConsórcios–1ºsemestrede2027"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T175100Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270819T150000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Ranking] Ranking de Consórcios – 1º semestre de 2027"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Ranking de Consórcios – 1º semestre de 2027"
+      }
+    ]
+  },
+  {
+    "tag": "Ranking",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics32RankingdeReclamações–2ºtrimestrede2027"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T174800Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270812T150000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Ranking] Ranking de Reclamações – 2º trimestre de 2027"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Ranking de Reclamações – 2º trimestre de 2027"
+      }
+    ]
+  },
+  {
+    "tag": "Ranking",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics31RankingdeReclamações–1ºtrimestrede2027"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T174800Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270506T150000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Ranking] Ranking de Reclamações – 1º trimestre de 2027"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Ranking de Reclamações – 1º trimestre de 2027"
+      }
+    ]
+  },
+  {
+    "tag": "Ranking",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics34RankingdeConsórcios–2ºsemestrede2026"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T175100Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270216T150000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Ranking] Ranking de Consórcios – 2º semestre de 2026"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Ranking de Consórcios – 2º semestre de 2026"
+      }
+    ]
+  },
+  {
+    "tag": "Ranking",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics30RankingdeReclamações–4ºtrimestrede2026"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T174000Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20270204T150000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Ranking] Ranking de Reclamações – 4º trimestre de 2026"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Ranking de Reclamações – 4º trimestre de 2026"
+      }
+    ]
+  },
+  {
+    "tag": "Ranking",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
         "value": "agendaics29RankingdeReclamações–3ºtrimestrede2026"
       },
       {
@@ -68905,36 +69445,6 @@
       {
         "name": "UID",
         "params": "",
-        "value": "agendaics23Firmus-PesquisadeExpectativasdeEmpresas"
-      },
-      {
-        "name": "DTSTAMP",
-        "params": "",
-        "value": "20251002T125100Z"
-      },
-      {
-        "name": "DTSTART",
-        "params": ";TZID=America/Sao_Paulo",
-        "value": "20261221T100000"
-      },
-      {
-        "name": "SUMMARY",
-        "params": "",
-        "value": "[Sondagens] Firmus - Pesquisa de Expectativas de Empresas"
-      },
-      {
-        "name": "DESCRIPTION",
-        "params": "",
-        "value": "Firmus - Pesquisa de Expectativas de Empresas"
-      }
-    ]
-  },
-  {
-    "tag": "Sondagens",
-    "props": [
-      {
-        "name": "UID",
-        "params": "",
         "value": "agendaics17QuestionárioPré-Copom-Resultadosquantitativosagregados"
       },
       {
@@ -68956,6 +69466,36 @@
         "name": "DESCRIPTION",
         "params": "",
         "value": "Questionário Pré-Copom - Resultados quantitativos agregados"
+      }
+    ]
+  },
+  {
+    "tag": "Sondagens",
+    "props": [
+      {
+        "name": "UID",
+        "params": "",
+        "value": "agendaics23Firmus-PesquisadeExpectativasdeEmpresas"
+      },
+      {
+        "name": "DTSTAMP",
+        "params": "",
+        "value": "20261207T185000Z"
+      },
+      {
+        "name": "DTSTART",
+        "params": ";TZID=America/Sao_Paulo",
+        "value": "20261214T100000"
+      },
+      {
+        "name": "SUMMARY",
+        "params": "",
+        "value": "[Sondagens] Firmus - Pesquisa de Expectativas de Empresas"
+      },
+      {
+        "name": "DESCRIPTION",
+        "params": "",
+        "value": "Firmus - Pesquisa de Expectativas de Empresas"
       }
     ]
   },
