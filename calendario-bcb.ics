@@ -21013,6 +21013,19 @@ DESCRIPTION:Divulgação de Indicadores do IBGE: Pesquisa Industrial Mensal
 URL:https://servicodados.ibge.gov.br/api/v3/calendario/9296
 END:VEVENT
 BEGIN:VEVENT
+UID:ibge-4296@calendario-economico
+DTSTAMP:20260911T120000Z
+DTSTART;TZID=America/Sao_Paulo:20260911T090000
+DTEND;TZID=America/Sao_Paulo:20260911T093000
+SUMMARY:[IBGE] INPC – agosto/2026
+DESCRIPTION:Divulgação de Indicadores do IBGE: Índice Nacional de Preço
+ s ao Consumidor.\nReferência: agosto/2026.\nHorário de Brasília\, conve
+ rtido do UTC publicado na API de calendário do IBGE (12:00 UTC correspond
+ e a 09:00 em Brasília).\nFonte: https://servicodados.ibge.gov.br/api/v3/c
+ alendario/9258
+URL:https://servicodados.ibge.gov.br/api/v3/calendario/9258
+END:VEVENT
+BEGIN:VEVENT
 UID:ibge-4297@calendario-economico
 DTSTAMP:20260911T120000Z
 DTSTART;TZID=America/Sao_Paulo:20260911T090000
@@ -22930,6 +22943,20 @@ DESCRIPTION:Produtos da Geociências do IBGE: Características Urbanística
  ário do IBGE (12:00 UTC corresponde a 09:00 em Brasília).\nFonte: https:
  //servicodados.ibge.gov.br/api/v3/calendario/
 URL:https://www.ibge.gov.br/comunicados/48649
+END:VEVENT
+BEGIN:VEVENT
+UID:ibge-4596@calendario-economico
+DTSTAMP:20261216T130000Z
+DTSTART;TZID=America/Sao_Paulo:20261216T100000
+DTEND;TZID=America/Sao_Paulo:20261216T103000
+SUMMARY:[IBGE] Base Cartográfica Contínua do Estado do Rio de Janeiro\, e
+ scala 1:25.000\, BC25_RJ
+DESCRIPTION:Produtos da Geociências do IBGE: Base Cartográfica Contínua 
+ do Estado do Rio de Janeiro\, escala 1:25.000\, BC25_RJ\, versão 2026.\nH
+ orário de Brasília\, convertido do UTC publicado na API de calendário d
+ o IBGE (12:00 UTC corresponde a 09:00 em Brasília).\nFonte: https://servi
+ codados.ibge.gov.br/api/v3/calendario/15807
+URL:https://servicodados.ibge.gov.br/api/v3/calendario/15807
 END:VEVENT
 BEGIN:VEVENT
 UID:agendaics201IndicadoreseconômicosSelecionados(Indeco)

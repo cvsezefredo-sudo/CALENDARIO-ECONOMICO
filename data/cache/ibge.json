@@ -240,6 +240,16 @@
     "all_day": false
   },
   {
+    "uid": "ibge-4596@calendario-economico",
+    "tag": "IBGE",
+    "summary": "Base Cartográfica Contínua do Estado do Rio de Janeiro, escala 1:25.000, BC25_RJ",
+    "description": "Produtos da Geociências do IBGE: Base Cartográfica Contínua do Estado do Rio de Janeiro, escala 1:25.000, BC25_RJ, versão 2026.\nHorário de Brasília, convertido do UTC publicado na API de calendário do IBGE (12:00 UTC corresponde a 09:00 em Brasília).\nFonte: https://servicodados.ibge.gov.br/api/v3/calendario/15807",
+    "start": "2026-12-16T10:00:00-03:00",
+    "end": "2026-12-16T10:30:00-03:00",
+    "url": "https://servicodados.ibge.gov.br/api/v3/calendario/15807",
+    "all_day": false
+  },
+  {
     "uid": "ibge-4590@calendario-economico",
     "tag": "IBGE",
     "summary": "Características Urbanísticas do Entorno dos Domicílios 2022: Resultados Experime",
@@ -990,13 +1000,13 @@
     "all_day": false
   },
   {
-    "uid": "ibge-4298@calendario-economico",
+    "uid": "ibge-4296@calendario-economico",
     "tag": "IBGE",
-    "summary": "SINAPI – agosto/2026",
-    "description": "Divulgação de Indicadores do IBGE: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil.\nReferência: agosto/2026.\nHorário de Brasília, convertido do UTC publicado na API de calendário do IBGE (12:00 UTC corresponde a 09:00 em Brasília).\nFonte: https://servicodados.ibge.gov.br/api/v3/calendario/9270",
+    "summary": "INPC – agosto/2026",
+    "description": "Divulgação de Indicadores do IBGE: Índice Nacional de Preços ao Consumidor.\nReferência: agosto/2026.\nHorário de Brasília, convertido do UTC publicado na API de calendário do IBGE (12:00 UTC corresponde a 09:00 em Brasília).\nFonte: https://servicodados.ibge.gov.br/api/v3/calendario/9258",
     "start": "2026-09-11T09:00:00-03:00",
     "end": "2026-09-11T09:30:00-03:00",
-    "url": "https://servicodados.ibge.gov.br/api/v3/calendario/9270",
+    "url": "https://servicodados.ibge.gov.br/api/v3/calendario/9258",
     "all_day": false
   },
   {
@@ -1007,6 +1017,16 @@
     "start": "2026-09-11T09:00:00-03:00",
     "end": "2026-09-11T09:30:00-03:00",
     "url": "https://servicodados.ibge.gov.br/api/v3/calendario/9256",
+    "all_day": false
+  },
+  {
+    "uid": "ibge-4298@calendario-economico",
+    "tag": "IBGE",
+    "summary": "SINAPI – agosto/2026",
+    "description": "Divulgação de Indicadores do IBGE: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil.\nReferência: agosto/2026.\nHorário de Brasília, convertido do UTC publicado na API de calendário do IBGE (12:00 UTC corresponde a 09:00 em Brasília).\nFonte: https://servicodados.ibge.gov.br/api/v3/calendario/9270",
+    "start": "2026-09-11T09:00:00-03:00",
+    "end": "2026-09-11T09:30:00-03:00",
+    "url": "https://servicodados.ibge.gov.br/api/v3/calendario/9270",
     "all_day": false
   },
   {
